@@ -1,0 +1,7 @@
+gait_dataset_full/
+model.pkl
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+.env
